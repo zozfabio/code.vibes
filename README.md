@@ -1,6 +1,6 @@
-# O Engenheiro Vibecoder
+# code.vibes
 
-Material dos vídeos do canal **O Engenheiro Vibecoder** no YouTube: funcionalidades de sistemas de gestão
+Material dos vídeos do canal **code.vibes** no YouTube: funcionalidades de sistemas de gestão
 (ERP, CRM…) que fazem diferença no dia de quem usa, construídas com agente de IA, mas com cuidado de engenharia.
 
 Cada episódio tem uma pasta com:
@@ -19,4 +19,4 @@ Cada episódio tem uma pasta com:
 ## Licença
 
 Conteúdo sob [CC BY 4.0](LICENSE): use, adapte e compartilhe à vontade, inclusive comercialmente, citando a fonte
-(O Engenheiro Vibecoder, github.com/zozfabio/engenheiro-vibecoder).
+(code.vibes, github.com/zozfabio/code.vibes).
